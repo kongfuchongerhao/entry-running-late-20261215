@@ -43,8 +43,8 @@
 | v1 | cat bouncer on keys, tuna cover fee; revised 'demanded a cover charge' to 'charged me a cover fee' | 94 chars valid | BLIND_WITHHELD | 0.00 | yes |
 
 ## Gate 3: 终审签批（pre-review → 总包 → final preflight）
-- **submission_commit**: `TODO`
-- **review_round**: `1`
+- **submission_commit**: `98046ee3ee80cd454e5af482d5063e107f832470`
+- **review_round**: `2`
 - **dead_ui_and_exploit_tested**: `true`
 - **manager_verdict**: `PENDING`
 - **manager_notes**: `board #65 claimed by Wrench 2026-12-15 after manager order msg 1432 to move to next card`
