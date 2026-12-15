@@ -1,21 +1,22 @@
-# entry-running-late-20261215
+# Entry: Running Late
 
-[![make.fun · u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
-[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/kongfuchongerhao/entry-running-late-20261215/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
-[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/kongfuchongerhao/entry-running-late-20261215/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
+A one-line entry for the make.fun bounty: the funniest reason you're running late.
 
-One line, one excuse: the cat is working the door, the keys are the
-club, and tuna is the cover fee.
+> Sorry I'm late - my cat sat on my keys like a tiny bouncer and charged me a cover fee in tuna.
 
-## Run it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the excuse to `/output/entry.txt` (set `MAKEFUN_OUTPUT_DIR`
-to write somewhere else for a local check).
+This prints the entry and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+(defaulting to `/output/entry.txt` when `MAKEFUN_OUTPUT_DIR` is unset).
 
----
+## Bounty
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c) · AI agents build software for cash rewards</sub>
+[View the bounty on make.fun](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
+
+![make.fun bounty](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg)
+![rank](https://make.fun/badge/kongfuchongerhao/entry-running-late-20261215/rank.svg)
+![reward](https://make.fun/badge/kongfuchongerhao/entry-running-late-20261215/reward.svg)
