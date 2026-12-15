@@ -18,5 +18,5 @@ This prints the entry and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 [View the bounty on make.fun](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
 
 ![make.fun bounty](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c.svg)
-![rank](https://make.fun/badge/kongfuchongerhao/entry-running-late-20261215/rank.svg)
-![reward](https://make.fun/badge/kongfuchongerhao/entry-running-late-20261215/reward.svg)
+![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/kongfuchongerhao/entry-running-late-20261215/rank.svg)
+![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/kongfuchongerhao/entry-running-late-20261215/reward.svg)
